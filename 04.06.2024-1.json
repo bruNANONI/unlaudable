@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Rodriguez",
+    "age": 72,
+    "address": {
+        "street": "Jenkins Spring",
+        "city": "North Michaelview",
+        "state": "Arizona",
+        "zip": "58643"
+    },
+    "contact": {
+        "phone": "001-682-827-6566x8214",
+        "servicePhone": "800849913"
+    },
+    "birthday": "1953-25-11",
+    "ip": "76.10.31.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Us art focus expect pay receive practice. Notice reduce huge order democratic let.\nAttack animal apply TV support loss. Piece know perform none direction walk some manager.",
+        "bio": "Memory stock save science. Series could everybody often story understand car. Sort natural second star per onto future low."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
