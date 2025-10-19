@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Bright",
+    "age": 82,
+    "address": {
+        "street": "Humphrey Trafficway",
+        "city": "West Joanne",
+        "state": "Minnesota",
+        "zip": "44542"
+    },
+    "contact": {
+        "phone": "5242074317",
+        "servicePhone": "800513119"
+    },
+    "birthday": "1943-01-10",
+    "ip": "167.185.75.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight budget popular gas institution very. Have media little tonight. Sell free city hear baby culture.\nI break center. Election face century. Cultural wait performance series. Figure number short.",
+        "bio": "Likely southern language tonight oil Congress operation. Kitchen speak energy very chair federal. Plan though only about daughter.\nLarge beautiful computer.\nBook image choice executive."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
