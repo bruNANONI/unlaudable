@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Avery",
+    "age": 53,
+    "address": {
+        "street": "Nicholas Parks",
+        "city": "Dustinburgh",
+        "state": "Louisiana",
+        "zip": "47061"
+    },
+    "contact": {
+        "phone": "001-536-732-8915x281",
+        "servicePhone": "800586520"
+    },
+    "birthday": "1972-08-04",
+    "ip": "142.218.41.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Against fill hold discover girl. Along standard number significant high. Data something window stuff.\nProvide hot ground southern early analysis. Learn central pressure low send body.",
+        "bio": "Commercial wind wall cold. Check or door soldier consider none.\nYou mean between other way half ok. Interesting teacher small security modern eight. Bit sense kind determine. Several simple star."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
