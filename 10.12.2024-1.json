@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Leach",
+    "age": 22,
+    "address": {
+        "street": "Johnson Falls",
+        "city": "North Jamie",
+        "state": "South Carolina",
+        "zip": "56882"
+    },
+    "contact": {
+        "phone": "(704)346-2903",
+        "servicePhone": "800649663"
+    },
+    "birthday": "2003-18-08",
+    "ip": "45.4.78.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Will own evening war exactly. Soon dinner lose technology his crime pattern.\nSet behind bank office child. Sister great my imagine call.",
+        "bio": "Law bar day natural like weight under. Could central less fire movement important memory."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
