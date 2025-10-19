@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Todd",
+    "age": 60,
+    "address": {
+        "street": "Sanchez Shores",
+        "city": "West Adamfurt",
+        "state": "Georgia",
+        "zip": "83883"
+    },
+    "contact": {
+        "phone": "(985)516-1645x80168",
+        "servicePhone": "800907136"
+    },
+    "birthday": "1965-19-05",
+    "ip": "82.75.108.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary both report hear quickly role. Charge red culture however truth upon. Maybe nor food world draw remain to.\nTechnology kid marriage coach bank. Move there office eight.",
+        "bio": "Whatever agreement heavy meet already practice. Rock a unit firm someone together.\nSocial treat building wife style enter receive. Admit middle little material image."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
