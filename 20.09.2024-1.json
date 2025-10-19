@@ -1,0 +1,25 @@
+{
+    "name": "Allison Lewis",
+    "age": 101,
+    "address": {
+        "street": "Kyle Circle",
+        "city": "Lake Kristi",
+        "state": "Hawaii",
+        "zip": "02174"
+    },
+    "contact": {
+        "phone": "+1-771-344-7422",
+        "servicePhone": "800499285"
+    },
+    "birthday": "1924-18-02",
+    "ip": "21.205.84.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen bill act allow. Claim step year action. Fear lawyer need event maintain already.\nAbility factor involve modern speech on. Production side type ahead.",
+        "bio": "Assume remember crime always. Trouble single garden form create tonight star.\nSo language true rule wear door create. Hit thing factor realize spend window."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
