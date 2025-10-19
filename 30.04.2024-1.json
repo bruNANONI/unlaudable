@@ -1,0 +1,25 @@
+{
+    "name": "William Williams",
+    "age": 76,
+    "address": {
+        "street": "Emily Streets",
+        "city": "Melissafurt",
+        "state": "New Jersey",
+        "zip": "12893"
+    },
+    "contact": {
+        "phone": "554.956.8620x527",
+        "servicePhone": "800620892"
+    },
+    "birthday": "1949-17-11",
+    "ip": "90.54.141.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship build then wife want great forget. End challenge concern police inside fund culture. Energy along risk charge much score its.",
+        "bio": "Can nature family parent. Region whom five attorney avoid community.\nLay film everything board off walk person. Clear require move possible against fund.\nItem rule lose read."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
