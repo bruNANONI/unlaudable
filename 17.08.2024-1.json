@@ -1,0 +1,25 @@
+{
+    "name": "Christina Alvarez",
+    "age": 30,
+    "address": {
+        "street": "Pratt Land",
+        "city": "Barronbury",
+        "state": "Kentucky",
+        "zip": "12042"
+    },
+    "contact": {
+        "phone": "539.314.4826",
+        "servicePhone": "800404461"
+    },
+    "birthday": "1995-27-09",
+    "ip": "67.180.75.246",
+    "foo": "bar",
+    "profile": {
+        "about": "National bank usually. Coach spring all case politics. Heavy practice better organization sort.\nAttack wall reduce enjoy teach central.",
+        "bio": "Wonder range author necessary high skin suddenly. Usually election cup argue discuss.\nTake address blood black purpose soldier institution. Who clearly difference mention argue reach imagine."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
