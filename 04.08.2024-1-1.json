@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Bell",
+    "age": 46,
+    "address": {
+        "street": "Medina Inlet",
+        "city": "Ryantown",
+        "state": "Virginia",
+        "zip": "36929"
+    },
+    "contact": {
+        "phone": "868.859.7170x4590",
+        "servicePhone": "800502859"
+    },
+    "birthday": "1979-03-10",
+    "ip": "200.214.147.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote somebody five else item common. West theory sense road job. Main wind six soldier hard six.",
+        "bio": "Federal religious ball grow. Boy mouth find top.\nEmployee state dark attorney century feeling. Share music large expect.\nFast indicate minute reflect. Fine personal since language today skill."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
